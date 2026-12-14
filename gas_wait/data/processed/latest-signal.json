@@ -11,5 +11,6 @@
     "Recent pump prices have been moving down.",
     "Wholesale gasoline markets lean toward lower prices.",
     "Crude oil markets lean toward lower prices."
-  ]
+  ],
+  "data_warning": "WARNING: Latest retail print is from 2026-12-07 (7 day(s) behind the expected Monday 2026-12-14). Signal may be stale."
 }
