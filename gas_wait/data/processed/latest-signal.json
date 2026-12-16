@@ -1,16 +1,15 @@
 {
-  "signal": "WAIT",
-  "predicted_change_dollars_per_gallon": -0.040451,
-  "predicted_change_cents_per_gallon": -4.0,
+  "signal": "NO CLEAR SIGNAL",
+  "predicted_change_dollars_per_gallon": -0.025639,
+  "predicted_change_cents_per_gallon": -2.6,
   "horizon": "7 days",
-  "latest_data_date": "2026-12-07",
+  "latest_data_date": "2026-12-14",
   "model": "ridge_full",
-  "prediction_date": "2026-12-08",
+  "prediction_date": "2026-12-15",
   "national_weekly_disclaimer": "National weekly signal \u2014 not local station pricing.",
   "explanations": [
     "Recent pump prices have been moving down.",
-    "Wholesale gasoline markets lean toward lower prices.",
-    "Crude oil markets lean toward lower prices."
-  ],
-  "data_warning": "WARNING: Latest retail print is from 2026-12-07 (7 day(s) behind the expected Monday 2026-12-14). Signal may be stale."
+    "Wholesale gasoline markets lean toward higher prices.",
+    "Crude oil prices have been falling."
+  ]
 }
