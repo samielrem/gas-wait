@@ -11,5 +11,6 @@
     "Recent pump prices have been moving down.",
     "Crude oil prices have been falling.",
     "Gasoline prices are falling in the wholesale market."
-  ]
+  ],
+  "data_warning": "WARNING: Latest retail print is from 2026-12-14 (7 day(s) behind the expected Monday 2026-12-21). Signal may be stale."
 }
