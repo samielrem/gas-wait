@@ -1,7 +1,7 @@
 {
-  "signal": "WAIT",
-  "predicted_change_dollars_per_gallon": -0.081706,
-  "predicted_change_cents_per_gallon": -8.2,
+  "signal": "NO CLEAR SIGNAL",
+  "predicted_change_dollars_per_gallon": 0.010651,
+  "predicted_change_cents_per_gallon": 1.1,
   "horizon": "7 days",
   "latest_data_date": "2026-12-21",
   "model": "ridge_full",
@@ -9,7 +9,7 @@
   "national_weekly_disclaimer": "National weekly signal \u2014 not local station pricing.",
   "explanations": [
     "Recent pump prices have been moving down.",
-    "Gasoline prices are falling in the wholesale market.",
-    "Crude oil prices have been falling."
+    "Gasoline prices are rising in the wholesale market.",
+    "Crude oil prices have been rising."
   ]
 }
